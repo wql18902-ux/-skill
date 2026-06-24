@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-06-23",
+  "interfaces": {
+    "official_data_verification": {
+      "description": "用于核验招生计划、章程、投档线、选科要求等官方事实。",
+      "required_inputs": [
+        "province",
+        "year",
+        "batch",
+        "subject_category",
+        "target_item"
+      ],
+      "source_priority": [
+        "省考试院/教育考试院",
+        "阳光高考",
+        "学校本科招生网",
+        "学校教务处/学院官网",
+        "第三方平台交叉参考"
+      ],
+      "status_enum": [
+        "verified",
+        "pending",
+        "conflict",
+        "missing",
+        "outdated"
+      ],
+      "output_fields": [
+        "data_item",
+        "claim",
+        "official_source",
+        "publisher",
+        "year",
+        "checked_at",
+        "status",
+        "conflict_or_gap",
+        "next_action"
+      ]
+    },
+    "candidate_pool_generation": {
+      "description": "用于生成待核验候选池，不用于生成最终推荐名单。",
+      "required_inputs": [
+        "score",
+        "rank",
+        "province",
+        "subject_category",
+        "xuanke",
+        "batch",
+        "admission_mode",
+        "decision_weights"
+      ],
+      "candidate_status_enum": [
+        "method_demo",
+        "to_verify",
+        "verified_candidate",
+        "excluded"
+      ],
+      "output_fields": [
+        "candidate_id",
+        "college",
+        "major_or_group",
+        "city",
+        "admission_mode",
+        "chong_wen_bao",
+        "screening_reason",
+        "satisfaction_fields",
+        "official_verification_status",
+        "risk_notes",
+        "next_check"
+      ]
+    },
+    "campus_experience_research": {
+      "description": "用于调研宿舍、食堂、校区、交通、学风等真实体验信息。",
+      "required_inputs": [
+        "college",
+        "campus",
+        "major_or_school",
+        "user_concern"
+      ],
+      "source_type_enum": [
+        "official",
+        "student_firsthand",
+        "alumni",
+        "forum_or_social_media",
+        "third_party_summary"
+      ],
+      "confidence_enum": [
+        "high",
+        "medium",
+        "low",
+        "conflicting"
+      ],
+      "output_fields": [
+        "college",
+        "campus",
+        "topic",
+        "official_fact",
+        "experience_summary",
+        "source_type",
+        "confidence",
+        "conflict_points",
+        "questions_for_current_students",
+        "decision_impact"
+      ]
+    }
+  }
+}

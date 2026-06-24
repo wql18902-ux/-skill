@@ -1,0 +1,15 @@
+.DS_Store
+*.bak.*
+*.tmp
+*.log
+
+.git/
+.claude/
+.archive/
+
+results.tsv
+references/research/
+
+node_modules/
+.env
+.env.*

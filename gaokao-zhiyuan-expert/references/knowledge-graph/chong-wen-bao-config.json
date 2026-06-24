@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.1",
+  "updated": "2026-06-23",
+  "policy_year": 2026,
+  "disclaimer": "本文件所有数字（分段比例、冲稳保数量、线差区间、位次区间、初选范围等）均为经验启发式（heuristic），无官方来源背书。具体填报必须以该省教育考试院当年招生工作规定、目标院校招生章程和考生实际位次为准。",
+  "source_status": "heuristic",
+  "segment_definition": {
+    "high": "批次前15%（位次比例法适用）",
+    "middle": "15%-80%（同位分法适用）",
+    "low": "末尾20%，尤其压线30分以内（线差法适用）",
+    "note": "分段比例为经验值，各省一分一段表分布不同，须以实际数据为准"
+  },
+  "ratio_menu": [
+    {
+      "ratio": "5:3:2",
+      "when": "强冲型：分数有富余、愿意博更好院校，接受一定掉档风险"
+    },
+    {
+      "ratio": "3:5:2",
+      "when": "强意愿稳型：求稳为主，稳区间重点覆盖，最常见"
+    },
+    {
+      "ratio": "3:3:4",
+      "when": "重保型：分数敏感、不想掉批次，保底为主"
+    },
+    {
+      "ratio": "1:1:1",
+      "when": "平均型：无明确偏向，30/30/30（96志愿）或等分"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "CWB-H-LEGACY",
+      "segment": "high",
+      "segment_definition": "超一本线50+ / 位次前15%",
+      "mode": "legacy_college_major",
+      "ratio": "3:5:2",
+      "total_slots": 6,
+      "total_slots_note": "旧高考典型值，须核验本省当年文件",
+      "allocation": {
+        "chong": 2,
+        "wen": 3,
+        "bao": 1
+      },
+      "rationale": "旧高考6院校数量受限，高分段容错大可多冲，稳为主力",
+      "risk_note": "冲的院校必须服从调剂防退档"
+    },
+    {
+      "id": "CWB-M-LEGACY",
+      "segment": "middle",
+      "mode": "legacy_college_major",
+      "ratio": "2:3:1",
+      "total_slots": 6,
+      "total_slots_note": "旧高考典型值，须核验本省当年文件",
+      "allocation": {
+        "chong": 2,
+        "wen": 3,
+        "bao": 1
+      },
+      "rationale": "中分段稳为主，冲稳保各4-6个（2-2.5倍真实志愿数）",
+      "risk_note": "保的院校专业要能接受，城市专业尽量不再吃亏"
+    },
+    {
+      "id": "CWB-L-LEGACY",
+      "segment": "low",
+      "mode": "legacy_college_major",
+      "ratio": "1:2:3",
+      "total_slots": 6,
+      "total_slots_note": "旧高考典型值，须核验本省当年文件",
+      "allocation": {
+        "chong": 1,
+        "wen": 2,
+        "bao": 3
+      },
+      "rationale": "低分段求稳保底，用线差法定区间，保为主力",
+      "risk_note": "压线生务必服从调剂，保校选能接受的最低分专业"
+    },
+    {
+      "id": "CWB-H-NEWGROUP",
+      "segment": "high",
+      "mode": "new_college_major_group",
+      "ratio": "3:5:2",
+      "total_slots": 45,
+      "total_slots_note": "典型值（如广东45个），各省不同，须核验本省当年文件",
+      "allocation": {
+        "chong": 14,
+        "wen": 22,
+        "bao": 9
+      },
+      "rationale": "高分段专业组模式，冲的组敢服从调剂",
+      "risk_note": "手工操作时区间整体下调3-5分（经验值，非官方规则）"
+    },
+    {
+      "id": "CWB-M-NEWGROUP",
+      "segment": "middle",
+      "mode": "new_college_major_group",
+      "ratio": "3:5:2",
+      "total_slots": 45,
+      "total_slots_note": "典型值（如广东45个），各省不同，须核验本省当年文件",
+      "allocation": {
+        "chong": 12,
+        "wen": 23,
+        "bao": 10
+      },
+      "rationale": "中分段专业组，稳区间重点覆盖",
+      "risk_note": "专业组内主动选最低分专业保底，不被动调剂"
+    },
+    {
+      "id": "CWB-L-NEWGROUP",
+      "segment": "low",
+      "mode": "new_college_major_group",
+      "ratio": "2:3:5",
+      "total_slots": 45,
+      "total_slots_note": "典型值（如广东45个），各省不同，须核验本省当年文件",
+      "allocation": {
+        "chong": 9,
+        "wen": 14,
+        "bao": 22
+      },
+      "rationale": "低分段专业组重保，线差法定位",
+      "risk_note": "最后一个专业组填本批次最低校兜底防滑档"
+    },
+    {
+      "id": "CWB-H-MAJORCOLLEGE",
+      "segment": "high",
+      "mode": "new_major_college",
+      "ratio": "5:3:2",
+      "total_slots": 96,
+      "total_slots_note": "典型值（如山东96个），各省不同，须核验本省当年文件",
+      "allocation": {
+        "chong": 48,
+        "wen": 29,
+        "bao": 19
+      },
+      "rationale": "专业+院校模式无调剂风险，高分段可多冲；覆盖区间只需30-40个，剩余是操作空间",
+      "risk_note": "最后一个志愿填本批次最低校兜底（差50分以上为经验值，非官方规则）"
+    },
+    {
+      "id": "CWB-M-MAJORCOLLEGE",
+      "segment": "middle",
+      "mode": "new_major_college",
+      "ratio": "3:5:2",
+      "total_slots": 96,
+      "total_slots_note": "典型值（如山东96个），各省不同，须核验本省当年文件",
+      "allocation": {
+        "chong": 29,
+        "wen": 48,
+        "bao": 19
+      },
+      "rationale": "中分段专业+院校模式，稳区间全覆盖",
+      "risk_note": "满意度优先筛数量→录取难度排序，越难越前"
+    },
+    {
+      "id": "CWB-L-MAJORCOLLEGE",
+      "segment": "low",
+      "mode": "new_major_college",
+      "ratio": "2:3:5",
+      "total_slots": 96,
+      "total_slots_note": "典型值（如山东96个），各省不同，须核验本省当年文件",
+      "allocation": {
+        "chong": 19,
+        "wen": 29,
+        "bao": 48
+      },
+      "rationale": "低分段专业+院校模式重保，线差法定区间",
+      "risk_note": "兜底志愿必填，防滑档掉专科"
+    }
+  ],
+  "interval_design": {
+    "source_status": "heuristic",
+    "note": "以下线差/位次区间为经验值，无官方来源，须结合考生实际位次和目标院校往年数据调整",
+    "xian_cha_method": {
+      "chong": "线差往上拉3-10分",
+      "wen": "线差往下5分往上2-3分",
+      "bao": "线差往下20分往下5分"
+    },
+    "weici_method": {
+      "chong": "位次往上3%-20%",
+      "wen": "位次上下小幅",
+      "bao": "位次往下拉",
+      "note": "前15%一分一段表近似正比直线，可用百分比换算（经验判断）"
+    },
+    "tongweifen_method": {
+      "chong": "往年同位分往上拉3-10分",
+      "wen": "往年同位分往下5分往上2-3分",
+      "bao": "往年同位分往下20分往下5分",
+      "note": "今年位次→往年同位次→往年分数→按线差绝对值拉区间"
+    },
+    "data_conversion_order": "先把今年核心数据（位次/线差）换算到过去三年，再在各年划区间；禁止先划区间再换算"
+  },
+  "initial_screening_quantity": {
+    "source_status": "heuristic",
+    "note": "初选范围为经验值，须根据各省实际志愿数和考生时间调整",
+    "rule": "初选范围=真实志愿数量的2-3倍",
+    "legacy": "冲稳保各4-6个",
+    "new_group": "冲25/稳30/保35",
+    "major_college": "冲90/稳100/保100"
+  }
+}

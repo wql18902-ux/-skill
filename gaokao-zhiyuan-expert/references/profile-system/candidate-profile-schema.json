@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "status": "partial",
+  "updated_at": "2026-06-23",
+  "basic": {
+    "score": 500,
+    "rank": null,
+    "province": "广东",
+    "kelei": "物理类",
+    "xuanke": [],
+    "budget": "",
+    "special_limits": [],
+    "family_constraints": "主要在广东"
+  },
+  "self_cognition": {
+    "forty_year_life": "留在深圳，做公务员，生活稳定",
+    "interests": "未明确主动兴趣方向，偏向文科/管理/社科类氛围",
+    "ability_fit": "数学痛苦，动手能力差，偏理论/记忆/表达型",
+    "college_life_preference": "微微式校园生活——氛围美好、轻松、综合类、环境好"
+  },
+  "major_profile": {
+    "interest_list": [],
+    "excluded_majors": ["数学密集型专业", "实验密集型专业", "硬核工科专业"],
+    "ability": {
+      "strong": ["理论理解", "记忆", "表达"],
+      "weak": ["数学", "动手实践"],
+      "learning_style": "偏文科思维，不适应数理推导和实验操作"
+    },
+    "life_preference": "综合型校园氛围，环境优美，社交活跃，不追求硬核学术"
+  },
+  "city_profile": {
+    "preferred_tiers": ["一线城市", "新一线城市"],
+    "preferred_regions": ["珠三角"],
+    "excluded_cities": [],
+    "climate": "适应广东气候",
+    "family_distance": "留在广东，距离近",
+    "career_alignment": ["深圳", "广州"]
+  },
+  "career_vision": {
+    "industry": "公共部门/公务员",
+    "income_level": "中等稳定收入",
+    "work_life_balance": "追求稳定，工作生活平衡",
+    "forty_year_goal": "在深圳做公务员，生活安定"
+  },
+  "decision_weights": {
+    "college": 30,
+    "major": 35,
+    "city": 35,
+    "source": "画像启发：城市权重提高（深圳公务员目标+留在广东偏好）"
+  },
+  "risk_attitude": "balanced",
+  "family_opinion": {
+    "parent_type": "未明确",
+    "concerns": []
+  },
+  "notes": [
+    "2026-06-23：用户主动提供画像信息——40岁深圳公务员、数学痛苦、动手差、微微式校园期待、留广东",
+    "硬缺口：位次未提供、选科组合未确认",
+    "能力短板触发专业排除：避开数学/物理/化学/生物/机械/电子/土木等实验或数理密集专业"
+  ]
+}

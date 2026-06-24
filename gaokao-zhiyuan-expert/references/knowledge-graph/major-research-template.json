@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.1",
+  "updated": "2026-06-23",
+  "disclaimer": "本文件所有课程难度判断方法、就业数据和经验阈值均为启发式参考，无官方来源背书。B站播放量不代表课程实际难度；就业数据须以教育部、各高校就业质量报告和招聘平台实时数据为准。",
+  "source_status": "heuristic",
+  "difficulty_proxy": {
+    "method": "B站播放量法",
+    "logic": "播放量高=老师讲不明白学生听不懂=课程难；核心课学分越高越重要",
+    "operation": "查培养方案中5学分以上核心课→B站搜课程名→看播放量与盗版课数量",
+    "grading": [
+      {
+        "level": "red_ocean",
+        "label": "红海/极难",
+        "criteria": "播放量顶级梯队（如高数1.6亿）或盗版课极多",
+        "implication": "卷绩点需92分以上才有核心竞争力"
+      },
+      {
+        "level": "medium",
+        "label": "中等",
+        "criteria": "播放量中等（如离散数学290万）",
+        "implication": "及格60分容易、卷绩点难"
+      },
+      {
+        "level": "blue_ocean",
+        "label": "蓝海/较易",
+        "criteria": "播放量低/小众/盗版课少",
+        "implication": "难度可控，适合想要课余时间的人"
+      }
+    ]
+  },
+  "gpa_trap": {
+    "concept": "卷绩点门槛",
+    "logic": "及格60分容易，卷绩点要92分以上才有核心竞争力（保研/评奖/转专业）",
+    "checkpoints": [
+      "保研率",
+      "专业核心课淘汰率",
+      "转专业难度与门槛",
+      "是否要读研"
+    ],
+    "self_check": "选专业前问自己：要及格还是要卷？"
+  },
+  "research_dimensions": [
+    {
+      "dim": "专业概况",
+      "check": "阳光高考网/优志愿查专业基础介绍、培养目标、能力要求",
+      "importance": "high"
+    },
+    {
+      "dim": "培养方案",
+      "check": "查官网课程设置，重点看5学分以上核心课",
+      "importance": "high"
+    },
+    {
+      "dim": "能力要求",
+      "check": "查该专业对数学/物理/逻辑等能力的要求，与自身短板对照",
+      "importance": "high"
+    },
+    {
+      "dim": "选科要求",
+      "check": "新高考查选科要求是否匹配，不匹配选不了",
+      "importance": "high"
+    },
+    {
+      "dim": "就业去向",
+      "check": "查就业质量报告、从业方向、薪酬指数",
+      "importance": "high"
+    },
+    {
+      "dim": "学科评估",
+      "check": "查教育部学科评估等级",
+      "importance": "mid"
+    },
+    {
+      "dim": "大学生活",
+      "check": "硬核专业vs水专业的生活状态差异",
+      "importance": "mid"
+    },
+    {
+      "dim": "未来趋势",
+      "check": "结合经济周期与技术变革判断4-7年后前景",
+      "importance": "high"
+    },
+    {
+      "dim": "真实体验",
+      "check": "果壳选专业、B站专业视频、权威专业解读课程（只看专业趋势判断部分）",
+      "importance": "mid"
+    }
+  ],
+  "intention_score_four_index": {
+    "interest": "兴趣意愿（百分制）",
+    "ability_match": "能力匹配（百分制）",
+    "future_dev": "未来发展（百分制）",
+    "college_life": "大学生活（百分制）"
+  },
+  "bottom_line_thinking": {
+    "concept": "专业选择底线思维",
+    "three_vetoes": [
+      "能力短板：核心能力严重欠缺（如数学差选经济学）",
+      "硬性不符：身体条件/选科不符",
+      "本能厌恶：一票否决，没有任何专业值得用4年忍耐痛苦将就"
+    ]
+  },
+  "cognitive_bias_warning": {
+    "concept": "确认偏误",
+    "risk": "对专业盲目喜欢或厌恶，其实你根本不知道它学什么",
+    "fix": "出分前通盘了解所有专业（12大类92小类），破除信息差"
+  },
+  "self_cognition_four_questions": {
+    "questions": [
+      "我40岁想在哪个城市、做什么工作、每天工作几小时、月赚多少钱、过什么生活？",
+      "我到底喜欢什么专业/对什么感兴趣？",
+      "我到底适合什么专业（能力匹配）？",
+      "我想要什么样的大学生活（学业强度/水vs硬核）？"
+    ],
+    "method": "用40岁想过的反推专业选择；以就业为导向则用boss直聘看目标城市岗位要求倒推"
+  }
+}
